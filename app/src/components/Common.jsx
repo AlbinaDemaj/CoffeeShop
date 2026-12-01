@@ -1,3 +1,4 @@
+import BrandMark from "./BrandMark";
 import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
@@ -10,7 +11,7 @@ import { byId, defaultConfig, describe, groupsFor, hoursOn, isOpen, lineKey, loc
 export function Logo({ light }) {
   return (
     <Link to="/" className="flex items-center gap-2.5" aria-label="Corretto home">
-      <svg viewBox="0 0 64 64" className="h-9 w-9 shrink-0" aria-hidden="true"><rect width="64" height="64" rx="18" fill={light ? "#F7F1EA" : "#1F1611"} /><ellipse cx="32" cy="34" rx="13" ry="17" fill="#B86F2E" transform="rotate(-30 32 34)" /><path d="M26 22c6 6 6 18 12 24" stroke={light ? "#F7F1EA" : "#1F1611"} strokeWidth="3" fill="none" strokeLinecap="round" /></svg>
+      <BrandMark light={light} className="h-9 w-9" />
       <span className={`font-display text-xl tracking-[0.1em] sm:text-2xl sm:tracking-[0.12em] ${light ? "text-crema" : "text-espresso"}`}>CORRETTO</span>
     </Link>
   );
