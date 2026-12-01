@@ -1,0 +1,10 @@
+# The site is prebuilt into the repository root by `npm run build` (see app/).
+# Netlify just publishes it; no build step needed.
+[build]
+  publish = "."
+  command = "echo 'Prebuilt site, nothing to build'"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

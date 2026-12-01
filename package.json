@@ -1,46 +1,11 @@
 {
-  "name": "frontend",
-  "version": "0.1.0",
+  "name": "corretto-site",
   "private": true,
-  "dependencies": {
-    "@uidotdev/usehooks": "^2.4.1",
-    "axios": "^1.7.9",
-    "cra-template": "1.2.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-icons": "^5.4.0",
-    "react-router-dom": "^6.29.0",
-    "react-scripts": "5.0.1",
-    "web-vitals": "^4.2.4"
-  },
+  "description": "Corretto: coffee bar with order-ahead pickup, a drink customiser, live order tickets, a stamp-card loyalty programme, a bean shop and a barista queue. Source lives in app/, the built site is served from the repository root (GitHub Pages and Netlify).",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4.0.6",
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.5.2",
-    "tailwindcss": "^3.4.17"
+    "setup": "npm --prefix app install",
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "preview": "npm --prefix app run preview"
   }
 }
